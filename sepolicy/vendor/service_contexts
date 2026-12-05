@@ -1,9 +1,0 @@
-# Fingerprint
-com.motorola.hardware.biometric.fingerprint.IMotoFingerPrint/default            u:object_r:hal_fingerprint_test_service:s0
-com.motorola.hardware.biometric.fingerprint.IMotoFodSensorTest/default          u:object_r:hal_fingerprint_test_service:s0
-com.motorola.hardware.biometric.fingerprint.IMotoCaptiveSensorTest/default      u:object_r:hal_fingerprint_test_service:s0
-com.motorola.hardware.biometric.fingerprint.IMotoFpsNavigate/default            u:object_r:hal_fingerprint_test_service:s0
-com.fingerprints.fpc.extension.IFpcExtension/default                            u:object_r:hal_fingerprint_test_service:s0
-
-# NWK OPT Service
-vendor.mediatek.hardware.nwk_opt_new.INwkOptNew/default                         u:object_r:mtk_hal_nwk_opt_service:s0

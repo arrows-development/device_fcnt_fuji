@@ -1,0 +1,2 @@
+# SKU
+import /product/product.${ro.boot.hardware.sku}.prop

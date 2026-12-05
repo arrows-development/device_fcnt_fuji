@@ -6,6 +6,7 @@
 
 soong_namespace {
     imports: [
+        "device/motorola/mt6897-common",
         "hardware/google/interfaces",
         "hardware/google/pixel",
         "hardware/mediatek",
